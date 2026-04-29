@@ -1,0 +1,8 @@
+services:
+  student-records:
+    build: .
+    image: student-records:phase4
+    ports:
+      - "8080:3000"
+    env_file:
+      - .env
